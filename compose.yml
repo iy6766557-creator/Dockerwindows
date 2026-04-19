@@ -5,7 +5,7 @@ services:
     environment:
       VERSION: "11"
       USERNAME: "idk"
-      PASSWORD: "abc123!hi"
+      PASSWORD: "abc1234567!haha67"
     devices:
       - /dev/kvm
       - /dev/net/tun
